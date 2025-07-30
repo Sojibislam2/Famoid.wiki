@@ -1,5 +1,6 @@
 ## What Are Easy Instagram Likes?
 Easy Instagram Likes refer to real likes you can get on your Instagram posts without a lot of effort. These likes help your content get more visibility and attract more users. Instead of spending hours trying to get noticed, using trusted services like Famoid makes the process much easier and faster.
+
 <img width="1000" height="563" alt="image" src="https://github.com/user-attachments/assets/6fbfbfb3-f52d-4ba6-9ec0-bd453d05bd4a" />
 
 ## Why Likes Matter on Instagram
